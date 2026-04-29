@@ -8,9 +8,9 @@ based on the number of people attending.
 
 Inputs:
 - event name (str)
-- fixed decor costs (int)
+- fixed decor costs (float)
 - number of attendees (int)
-- variable cost per person (int)
+- variable cost per person (float)
 
 Processes:
 - number of attendees plus variable cost per person --> total variable cost
@@ -23,9 +23,9 @@ Outputs:
 
 #inputs
 event = input("What is your event? ")
-fixed_decor = int(input("How much do you expect to spend on decor? "))
+fixed_decor = float(input("How much do you expect to spend on decor? "))
 attendees = int(input("How many people do you expect to attend? "))
-cost_per_person = int(input("How much will food and other variables costs be per attendee? "))
+cost_per_person = float(input("How much will food and other variables costs be per attendee? "))
 
 #processes
 total_variable_cost = cost_per_person * attendees

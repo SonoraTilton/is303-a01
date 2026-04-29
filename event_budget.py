@@ -24,7 +24,7 @@ Outputs:
 #inputs
 event = input("What is your event? ")
 fixed_decor = int(input("How much do you expect to spend on decor? "))
-attendees = int(input("How many people do you exect to attend? "))
+attendees = int(input("How many people do you expect to attend? "))
 cost_per_person = int(input("How much will food and other variables costs be per attendee? "))
 
 #processes
